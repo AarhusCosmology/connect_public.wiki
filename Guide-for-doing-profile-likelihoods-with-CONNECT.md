@@ -1,4 +1,3 @@
-# Guide for doing profile likelihoods with CONNECT
 Follow this guide for doing profile likelihoods with CONNECT. This implementation will be updated, so things might change in the future. Stay tuned.
 
 ## Download and setup

@@ -24,7 +24,7 @@ Make sure to have a trained CONNECT model to use for the profile likelihoods. In
 ```
 and is placed in `/home/user/connect_public/trained_models/`. 
 
-Do an MCMC run with Monte Python as described in the [README](https://github.com/AarhusCosmology/connect_public) of the main branch. An hour with 4-6 chains is enough if using only Planck Lite. 
+Do an MCMC run with Monte Python as described in the [README](https://github.com/AarhusCosmology/connect_public#22-using-a-trained-neural-network-for-mcmc) of the main branch. An hour with 4-6 chains is enough if using only Planck Lite. 
 We assume the name of the output folder is `example_mcmc` and that the chain folder is located in `/home/user/montepython_public/chains/`. 
 
 The MCMC run is used to determine which points to optimise in. We use the same binned histograms that Monte Python uses when analysing.

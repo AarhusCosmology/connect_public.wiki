@@ -123,3 +123,5 @@ This will open all 2D profiles as interactive plots, where you can simply click 
 
 This will produce a file called `wrong_points.txt` containing all points to recompute. You can then run your profile likelihood job script again with the option `--recalculate <path to>/wrong_points.txt` in the `mpirun` command. This will recompute all the specified points and update them in the corresponding `.txt` files in the output folder.
 
+#### Recompute failed points
+Sometimes the optimisation can fail and output very high numbers. These are automatically removed when plotting interactively using the above-mentioned scripts because they differ by orders of magnitude. Failed points can be automatically detected and recomputed using the `--fix-points` flag. This does not read a secondary file as above, but scans through all the output to find failed points. The recomputed points are then updated in your output folder. Typically, a single run will fix all the points, but you might have to run it twice on rare occasions.
